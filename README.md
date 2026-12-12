@@ -11,7 +11,7 @@ Disclaimer: vibecoded but cool.
 A tiny Zsh / Oh My Zsh plugin to jump back to directories from your
 Atuin history.
 
-`atuin-cd` reads the `cwd` values from Atuin's SQLite database, sorts
+`caillou-blanc` reads the `cwd` values from Atuin's SQLite database, sorts
 them by most recent visit, displays them through `fzf`, shows a preview
 with recent Atuin commands and `eza`, and lets you either jump to the
 selected directory or insert it into the current command line.
@@ -43,8 +43,8 @@ jumping back there should be instant.
 Clone the repository:
 
 ``` bash
-git clone https://github.com/jerem-punk/atuin-cd \
-  ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/atuin-cd
+git clone https://github.com/jerem-punk/caillou-blanc \
+  ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/caillou-blanc
 ```
 
 Enable the plugin:
@@ -53,7 +53,7 @@ Enable the plugin:
 plugins=(
   git
   fzf
-  atuin-cd
+  caillou-blanc
 )
 ```
 
@@ -122,7 +122,7 @@ export ATUIN_DB=/path/to/history.db
 Alt+d
 ```
 
-The binding invokes the `atuin-cd-widget` ZLE widget.
+The binding invokes the `caillou-blanc-widget` ZLE widget.
 
 Its behavior depends on the current Zsh buffer:
 
