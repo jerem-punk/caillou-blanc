@@ -80,12 +80,6 @@ If the Zsh command line is not empty, the widget inserts the selected
 directory at the cursor position instead of running `cd`. The inserted
 path is shell-quoted when needed and always ends with `/`.
 
-The interactive directory picker can also be invoked manually:
-
-``` zsh
-atuin-select-dir
-```
-
 ## How it works
 
 The SQLite query generates three tab-separated fields:
