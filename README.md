@@ -100,6 +100,3 @@ Override it if needed:
 export ATUIN_DB=/path/to/history.db
 ```
 
-## License
-
-MIT
