@@ -30,11 +30,11 @@ jumping back there should be instant.
 
 ## Requirements
 
--   zsh
--   Atuin
--   sqlite3
--   fzf
--   eza
+- [zsh](https://www.zsh.org/)
+- [Atuin](https://atuin.sh/)
+- [sqlite3](https://sqlite.org/)
+- [fzf](https://github.com/junegunn/fzf)
+- [eza](https://github.com/eza-community/eza)
 
 ## Installation (Oh My Zsh)
 
