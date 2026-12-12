@@ -1,6 +1,6 @@
 # atuin-cd
 
-![logo](logo.jpg)
+![logo](logo.png)
 
 ----------------
 
@@ -28,7 +28,7 @@ jumping back there should be instant.
 -   Automatically adapts the preview layout to the terminal size.
 -   Keyboard shortcut (`Alt+d`) via a ZLE widget.
 
-![youhou](ecureuil-volant.jpg)
+![youhou](intro.jpg)
 
 ## Requirements
 
