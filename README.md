@@ -28,8 +28,6 @@ jumping back there should be instant.
 -   Automatically adapts the preview layout to the terminal size.
 -   Keyboard shortcut (`Alt+d`) via a ZLE widget.
 
-![youhou](intro.jpg)
-
 ## Requirements
 
 -   zsh
@@ -69,6 +67,8 @@ source ~/.zshrc
 ``` text
 Alt+d
 ```
+
+![youhou](intro.jpg)
 
 ## How it works
 
