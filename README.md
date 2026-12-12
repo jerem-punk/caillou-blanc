@@ -31,8 +31,8 @@ jumping back there should be instant.
 ## Requirements
 
 - [zsh](https://www.zsh.org/)
-- [Atuin](https://atuin.sh/)
-- [sqlite3](https://sqlite.org/)
+- [atuin](https://atuin.sh/)
+- [sqlite](https://sqlite.org/)
 - [fzf](https://github.com/junegunn/fzf)
 - [eza](https://github.com/eza-community/eza)
 
