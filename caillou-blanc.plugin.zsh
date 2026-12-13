@@ -17,7 +17,7 @@ eza -lah --icons --color=always "$dir"
 EOF
 }
 
-atuin-select-dir() {
+caillou_blanc_select_dir() {
   local db="${ATUIN_DB:-$HOME/.local/share/atuin/history.db}"
   sqlite3 "$db" "
     SELECT
@@ -43,11 +43,11 @@ atuin-select-dir() {
     --preview-window "$(fzf_preview_layout)"
 }
 
-atuin-cd-widget() {
+caillou_blanc_widget() {
   local selected_dir
   local was_empty=$(( ${#BUFFER} == 0 ))
 
-  selected_dir="$(atuin-select-dir)"
+  selected_dir="$(caillou_blanc_select_dir)"
   [[ -z "$selected_dir" ]] && zle redisplay && return 0
 
   if (( was_empty )); then
@@ -58,5 +58,5 @@ atuin-cd-widget() {
   fi
 }
 
-zle -N atuin-cd-widget
-bindkey '^[d' atuin-cd-widget
+zle -N caillou_blanc_widget
+bindkey '^[d' caillou_blanc_widget
